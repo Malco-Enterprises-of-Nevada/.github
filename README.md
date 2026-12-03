@@ -10,3 +10,5 @@ Org-wide reusable workflows for Malco-Enterprises-of-Nevada.
   private-only secret never reaches it). Until one exists the job logs a notice and skips.
   This repo is public because a public repo can only call reusable workflows from public repos;
   keep secrets out of it.
+- `SECURITY.md` — how to report a vulnerability. GitHub also shows it on org repos that don't
+  have their own.
